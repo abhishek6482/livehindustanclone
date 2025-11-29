@@ -1,66 +1,55 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import SectionHeader from './components/SectionHeader';
+import NewsCard from './components/NewsCard';
+import { fetchArticles, REVALIDATE_SECONDS } from './lib/api';
 
-export default function Home() {
+export const revalidate = REVALIDATE_SECONDS;
+
+export default async function HomePage() {
+  const articles = await fetchArticles();
+
+  const topStories = articles.slice(0, 3);
+  const country = articles.filter(a => a.category === 'देश').slice(0, 6);
+  const sports = articles.filter(a => a.category === 'खेल').slice(0, 6);
+  const business = articles.filter(a => a.category === 'बिज़नेस').slice(0, 6);
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      {/* Hero / Top stories */}
+      <div className="grid-3" style={{ marginTop: '1.5rem' }}>
+        {topStories.map((a, idx) => (
+          <NewsCard key={a.id} article={a} priority={idx === 0} />
+        ))}
+      </div>
+
+      {/* Country */}
+      <section style={{ marginTop: '2.5rem' }}>
+        <SectionHeader title="देश" id="देश" />
+        <div className="grid-articles">
+          {(country.length ? country : articles.slice(0, 6)).map(a => (
+            <NewsCard key={a.id} article={a} />
+          ))}
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      {/* Sports */}
+      <section style={{ marginTop: '2.5rem' }}>
+        <SectionHeader title="खेल" id="खेल" />
+        <div className="grid-articles">
+          {(sports.length ? sports : articles.slice(0, 6)).map(a => (
+            <NewsCard key={a.id} article={a} />
+          ))}
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Business */}
+      <section style={{ marginTop: '2.5rem', marginBottom: '3rem' }}>
+        <SectionHeader title="बिज़नेस" id="बिज़नेस" />
+        <div className="grid-articles">
+          {(business.length ? business : articles.slice(0, 6)).map(a => (
+            <NewsCard key={a.id} article={a} />
+          ))}
+        </div>
+      </section>
+    </>
   );
 }

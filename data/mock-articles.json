@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1",
+    "slug": "delhi-pollution-levels-rise-november",
+    "title": "दिल्ली में वायु प्रदूषण स्तर बढ़े, प्रशासन ने अलर्ट जारी किया",
+    "description": "AQI में वृद्धि, स्कूलों में वैकल्पिक उपायों पर विचार, विशेषज्ञों की राय...",
+    "imageUrl": "https://images.unsplash.com/photo-1542362567-b07e54358753",
+    "author": "Desk",
+    "category": "देश",
+    "publishedAt": "2025-11-26T10:30:00Z",
+    "content": "<p>दिल्ली में प्रदूषण स्तर फिर से खतरनाक स्तर तक पहुंच गया है...</p>"
+  },
+  {
+    "id": "2",
+    "slug": "india-wins-series-against-australia",
+    "title": "भारत ने ऑस्ट्रेलिया के खिलाफ रोमांचक मुकाबले में सीरीज जीती",
+    "description": "आखिरी ओवर में मुकाबला, स्टार खिलाड़ी का शानदार प्रदर्शन...",
+    "imageUrl": "https://images.unsplash.com/photo-1565787154274-c8d076ad34e7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y3JpY2tldHxlbnwwfHwwfHx8MA%3D%3D",
+    "author": "Sports Desk",
+    "category": "खेल",
+    "publishedAt": "2025-11-26T12:00:00Z",
+    "content": "<p>आखिरी ओवर में भारत ने जीत दर्ज की...</p>"
+  },
+  {
+    "id": "3",
+    "slug": "market-sees-sharp-rise-in-banking-stocks",
+    "title": "बाजार में बैंकिंग शेयरों की तेज़ी, निवेशकों में उत्साह",
+    "description": "निफ्टी बैंक में उछाल, विश्लेषकों का अनुमान...",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1684179641331-e89c6320b6a9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFya2V0aW5nfGVufDB8fDB8fHww",
+    "author": "Business Desk",
+    "category": "बिज़नेस",
+    "publishedAt": "2025-11-26T09:45:00Z",
+    "content": "<p>आज बाजार में बैंकिंग सेक्टर में तेज़ी देखी गई...</p>"
+  },
+  {
+    "id": "4",
+    "slug": "new-education-policy-implementation",
+    "title": "नई शिक्षा नीति के क्रियान्वयन पर राज्यों में चर्चा",
+    "description": "स्कूलों और कॉलेजों में बदलाव, छात्रों के लिए नए अवसर...",
+    "imageUrl": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=600&auto=format&fit=crop&q=60",
+    "author": "Business Desk",
+    "category": "बिज़नेस",
+    "publishedAt": "2025-11-26T14:20:00Z",
+    "content": "<p>नई शिक्षा नीति के तहत राज्यों में कार्यान्वयन की प्रक्रिया शुरू हो गई है...</p>"
+  },
+  {
+    "id": "5",
+    "slug": "indian-football-team-qualifies-worldcup",
+    "title": "भारतीय फुटबॉल टीम ने वर्ल्डकप के लिए क्वालीफाई किया",
+    "description": "ऐतिहासिक जीत, खिलाड़ियों और प्रशंसकों में उत्साह...",
+    "imageUrl": "https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?w=600&auto=format&fit=crop&q=60",
+    "author": "Sports Desk",
+    "category": "खेल",
+    "publishedAt": "2025-11-26T16:10:00Z",
+    "content": "<p>भारतीय फुटबॉल टीम ने पहली बार वर्ल्डकप के लिए क्वालीफाई कर इतिहास रच दिया...</p>"
+  },
+  {
+    "id": "6",
+    "slug": "technology-startups-see-growth",
+    "title": "टेक्नोलॉजी स्टार्टअप्स में तेज़ी, निवेशकों की बढ़ती रुचि",
+    "description": "AI और ब्लॉकचेन आधारित कंपनियों में निवेश...",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&auto=format&fit=crop&q=60",
+    "author": "Desk",
+    "category": "देश",
+    "publishedAt": "2025-11-26T15:00:00Z",
+    "content": "<p>भारत में टेक्नोलॉजी स्टार्टअप्स तेजी से बढ़ रहे हैं और निवेशकों का ध्यान आकर्षित कर रहे हैं...</p>"
+  },
+  {
+    "id": "7",
+    "slug": "international-trade-summit-india",
+    "title": "भारत में अंतरराष्ट्रीय व्यापार सम्मेलन का आयोजन",
+    "description": "कई देशों के प्रतिनिधि शामिल, व्यापारिक समझौते पर चर्चा...",
+    "imageUrl": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=600&auto=format&fit=crop&q=60",
+    "author": "Business Desk",
+    "category": "बिज़नेस",
+    "publishedAt": "2025-11-26T17:30:00Z",
+    "content": "<p>दिल्ली में आयोजित अंतरराष्ट्रीय व्यापार सम्मेलन में कई देशों के प्रतिनिधि शामिल हुए...</p>"
+  },
+  {
+    "id": "8",
+    "slug": "india-launches-new-space-mission",
+    "title": "भारत ने नया अंतरिक्ष मिशन सफलतापूर्वक लॉन्च किया",
+    "description": "ISRO ने उपग्रह प्रक्षेपण किया, वैज्ञानिकों में उत्साह...",
+    "imageUrl": "https://images.unsplash.com/photo-1648281315089-7e54e0c6149c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aXNyb3xlbnwwfHwwfHx8MA%3D%3D",
+    "author": "Science Desk",
+    "category": "देश",
+    "publishedAt": "2025-11-27T09:00:00Z",
+    "content": "<p>भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने नया उपग्रह सफलतापूर्वक लॉन्च किया...</p>"
+  },
+  {
+    "id": "9",
+    "slug": "farmers-protest-against-new-bill",
+    "title": "किसानों ने नए बिल के खिलाफ प्रदर्शन किया",
+    "description": "दिल्ली और पंजाब में रैली, सरकार से बातचीत की मांग...",
+    "imageUrl": "https://images.unsplash.com/photo-1527847263472-aa5338d178b8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGZhcm1lcnxlbnwwfHwwfHx8MA%3D%3D",
+    "author": "Desk",
+    "category": "देश",
+    "publishedAt": "2025-11-27T11:15:00Z",
+    "content": "<p>किसानों ने नए कृषि बिल के विरोध में प्रदर्शन किया और सरकार से वार्ता की मांग की...</p>"
+  }
+
+]

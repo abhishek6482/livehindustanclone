@@ -1,0 +1,19 @@
+.wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.bar {
+  display: inline-block;
+  width: 4px;
+  height: 24px;
+  background: var(--brand-red);
+}
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .title { font-size: 1.5rem; }
+}
